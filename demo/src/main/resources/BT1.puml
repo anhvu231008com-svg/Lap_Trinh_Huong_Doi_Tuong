@@ -1,0 +1,15 @@
+@startuml 
+skinparam ClassAttributeIconSize 0
+
+
+class Point {
+    -x : int
+    -y : int
+    +Point()
+    +Point(x : int, y : int)
+    +khoiGan() : int
+    +diChuyen() : int
+    +hienThi() : void
+}
+
+@enduml
